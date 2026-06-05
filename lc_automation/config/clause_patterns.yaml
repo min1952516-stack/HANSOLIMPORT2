@@ -1,0 +1,36 @@
+# Regex patterns for detecting Bangladesh specific clauses
+patterns:
+  - clause_type: "L/C No. and Date Requirement"
+    regex: "(?i)(L/C\\s*No\\.?\\s*AND\\s*DATE|LETTER\\s*OF\\s*CREDIT\\s*NO\\.?\\s*AND\\s*DATE)"
+    risk_level: "medium"
+    recommended_wording: "WE CERTIFY THAT L/C NO. {lc_no} DATED {lc_issue_date} HAS BEEN MENTIONED ON ALL DOCUMENTS."
+  
+  - clause_type: "H.S. Code Requirement"
+    regex: "(?i)(H\\.?S\\.?\\s*CODE|HS\\s*CODE)\\s*([0-9.]+)"
+    risk_level: "high"
+    recommended_wording: "WE CERTIFY THAT H.S. CODE {hs_code} HAS BEEN MENTIONED ON ALL DOCUMENTS."
+
+  - clause_type: "P/I No. and Date Requirement"
+    regex: "(?i)(P/I\\s*NO\\.?\\s*AND\\s*DATE|PROFORMA\\s*INVOICE\\s*NO\\.?\\s*AND\\s*DATE)"
+    risk_level: "medium"
+    recommended_wording: "WE CERTIFY THAT PROFORMA INVOICE NO. {pi_no} DATED {pi_date} HAS BEEN MENTIONED ON ALL DOCUMENTS."
+
+  - clause_type: "TIN/BIN Requirement"
+    regex: "(?i)(TIN|BIN|VAT/BIN|VAT\\s*REGISTRATION\\s*NO\\.?)\\s*([0-9A-Z-]+)"
+    risk_level: "high"
+    recommended_wording: "WE CERTIFY THAT APPLICANT'S {tin_type} NO. {tin_no} HAS BEEN MENTIONED ON ALL DOCUMENTS."
+
+  - clause_type: "Country of Origin Certification"
+    regex: "(?i)(CERTIFICATE\\s*OF\\s*ORIGIN|COUNTRY\\s*OF\\s*ORIGIN)"
+    risk_level: "medium"
+    recommended_wording: "WE CERTIFY THAT THE GOODS ARE OF KOREAN ORIGIN."
+
+  - clause_type: "Sea-worthy Packing"
+    regex: "(?i)(SEA-WORTHY\\s*EXPORT\\s*STANDARD\\s*PACKING|SEAWORTHY\\s*PACKING)"
+    risk_level: "low"
+    recommended_wording: "WE CERTIFY THAT GOODS ARE PACKED IN SEA-WORTHY EXPORT STANDARD."
+
+  - clause_type: "Exact Wording / Must Mention"
+    regex: "(?i)(EXACT\\s*WORDING|MUST\\s*MENTION|MUST\\s*APPEAR\\s*ON\\s*ALL\\s*DOCUMENTS|MUST\\s*BE\\s*MENTIONED)"
+    risk_level: "high"
+    recommended_wording: "" # Needs manual review

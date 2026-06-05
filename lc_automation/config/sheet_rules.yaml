@@ -1,0 +1,20 @@
+# Rules for selecting output sheets
+rules:
+  CERTI:
+    condition: "Has clauses requiring separate certification"
+    default: true
+  SA보험:
+    condition: "Requires SA Insurance"
+    default: false
+  E-MAIL:
+    condition: "Requires Email Advice"
+    default: false
+  E-MAIL (2):
+    condition: "Requires 2nd Email Advice"
+    default: false
+  FAX:
+    condition: "Requires Fax Advice"
+    default: false
+  DHL:
+    condition: "Requires Non-negotiable docs via DHL/Courier"
+    default: false

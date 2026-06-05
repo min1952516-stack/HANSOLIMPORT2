@@ -1,0 +1,99 @@
+# L/C Fields to extract
+
+basic_info:
+  lc_no:
+    source_tag: "20"
+    required: true
+    description: "L/C Number"
+  lc_issue_date:
+    source_tag: "31C"
+    required: true
+    description: "L/C Issue Date"
+  lc_expiry:
+    source_tag: "31D"
+    required: false
+    description: "L/C Expiry Date and Place"
+  currency:
+    source_tag: "32B"
+    required: true
+    description: "Currency"
+  lc_amount:
+    source_tag: "32B"
+    required: true
+    description: "L/C Amount"
+
+party_info:
+  applicant_name:
+    source_tag: "50"
+    required: true
+    description: "Applicant Name"
+  applicant_address:
+    source_tag: "50"
+    required: true
+    description: "Applicant Address"
+  beneficiary_name:
+    source_tag: "59"
+    required: true
+    description: "Beneficiary Name"
+  beneficiary_address:
+    source_tag: "59"
+    required: true
+    description: "Beneficiary Address"
+  drawee_bank:
+    source_tag: "42a / 42A"
+    required: false
+    description: "Drawee Bank"
+
+shipment_info:
+  port_of_loading:
+    source_tag: "44E"
+    required: true
+    description: "Port of Loading"
+  port_of_discharge:
+    source_tag: "44F"
+    required: true
+    description: "Port of Discharge"
+  latest_shipment_date:
+    source_tag: "44C"
+    required: false
+    description: "Latest Date of Shipment"
+  goods_description:
+    source_tag: "45A"
+    required: true
+    description: "Description of Goods"
+
+conditional_info:
+  hs_code:
+    source_tag: ["45A", "46A", "47A"]
+    required: false
+    description: "H.S. Code"
+  pi_no:
+    source_tag: ["45A", "46A", "47A"]
+    required: false
+    description: "P/I No."
+  pi_date:
+    source_tag: ["45A", "46A", "47A"]
+    required: false
+    description: "P/I Date"
+
+bangladesh_special:
+  applicant_tin_no:
+    source_tag: ["46A", "47A", "50"]
+    required: false
+    description: "Applicant TIN No."
+  applicant_bin_no:
+    source_tag: ["46A", "47A", "50"]
+    required: false
+    description: "Applicant BIN No."
+  applicant_vat_bin_no:
+    source_tag: ["46A", "47A", "50"]
+    required: false
+    description: "Applicant VAT/BIN No."
+  issuing_bank_tin_no:
+    source_tag: ["46A", "47A"]
+    required: false
+    description: "Issuing Bank TIN No."
+  issuing_bank_bin_no:
+    source_tag: ["46A", "47A"]
+    required: false
+    description: "Issuing Bank BIN No."
